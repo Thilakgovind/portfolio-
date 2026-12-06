@@ -8,7 +8,7 @@ A streaming-inspired portfolio for Thilak Govind S S, adapted from [Portfolio_se
 
 A Tamil/English voice-first money planner for small grocers. It turns speech and supplier-bill photos into reviewable entries, calculates a weekly cash forecast from store records, and flags collections and upcoming bills. The owner confirms before entries are saved or reminders are sent.
 
-[Official HackSprint project](https://www.commudle.com/builds/personal-admin-os-kirana-store) · [Demo](https://hacksprint-jet.vercel.app/demo) · [Original team repository](https://github.com/ShaanGS/hacksprint)
+[Official HackSprint project](https://www.commudle.com/builds/personal-admin-os-kirana-store) · [Demo](https://hacksprint-jet.vercel.app/demo) · [My fork](https://github.com/Thilakgovind/best-kirana-stores) · [Original team repository](https://github.com/ShaanGS/hacksprint)
 
 <p>
   <img src="https://raw.githubusercontent.com/ShaanGS/hacksprint/09e2bec0b014053b7713e77e8b8c4d007d966478/docs/screens/home.png" alt="Weekly cash forecast with labelled demo data" width="210">
