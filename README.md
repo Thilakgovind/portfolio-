@@ -55,7 +55,7 @@ These are original team screenshots with seeded data. The hosted interactive dem
 
 ## GitHub cleanup
 
-**December 6, 2026:** Audited 35 repositories and cross-checked 19 Vercel projects. Archived eight redundant, placeholder or practice repos in total; permanently deleted none.
+**December 6, 2026:** Audited 35 repositories and cross-checked 19 Vercel projects. Moved eight redundant, placeholder or practice repos out of active use. Five unlinked README-only placeholders were subsequently deleted; three repos remain archived.
 
 - The showcase points to one preferred link per project. Duplicate code with separately reachable public deployments was kept to avoid breaking those links.
 - Projects with a broken or unverified deploy are not advertised as working demos. Unique code and local-only projects remain available.
